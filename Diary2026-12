@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月の日記 | rmsm</title>
+<style>
+body {
+  margin: 0;
+  color: #5b506b;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  background-color: #eee5ff;
+  background-image:
+    linear-gradient(rgba(203, 180, 235, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(203, 180, 235, 0.35) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.container {
+  width: 88%;
+  max-width: 600px;
+  margin: 30px auto;
+}
+header {
+  text-align: center;
+  padding: 30px 20px;
+  background: #dfd0f5;
+  border-radius: 20px;
+  border: 3px dotted #b99bdd;
+  box-sizing: border-box;
+}
+header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: #665078;
+}
+/* 日記カード */
+.diary-entry {
+  margin-top: 22px;
+  padding: 25px;
+  background: #fff;
+  border: 2px solid #cdb5ea;
+  border-radius: 16px;
+  line-height: 2;
+  box-sizing: border-box;
+}
+/* 2個目以降のカード */
+.diary-entry + .diary-entry {
+  margin-top: 18px;
+}
+/* 戻るボタン */
+.back {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 25px;
+  padding: 15px;
+  text-align: center;
+  text-decoration: none;
+  color: #5b506b;
+  background: #fff;
+  border: 2px solid #cdb5ea;
+  border-radius: 14px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <h1>2026年11月</h1>
+</header>
+  
+<!-- 日記その1 -->
+<div class="diary-entry">
+
+「オークストリートの異変」を見ました。欠伸もたくさん出ましたが、キュートな映画でした。 <br>
+
+</div>
+<!-- 日記その2 -->
+<div class="diary-entry">
+
+「クレイフェイス」を見ました。面白すぎました。　<br>
+ジェームズ・ガン、どう考えても辞めないでほしいです。　<br>  
+
+</div>
+   <!-- 日記その1 -->
+<div class="diary-entry">
+「ヒーテッドライバルリー」を見終わりました。泣けました。 <br>
+彼らが二人でカリフォリニア・ディズニーワールドに行けないような世界を、許したくはないです。　<br>
+</div>
+
+ <!-- 日記その1 --> <div class="diary-entry">
+ 「クリスマスキャロル　三人のゴーストたち」を見ました。生きている心地がしました。<br>
+  なぜこれをタイ・ウェストが？　<br>
+ </div>
+
+  <!-- 日記その1 --> <div class="diary-entry">
+  2枚で1600円くらいのiPadフィルムを買ったら、たった数時間で画面が見えなくなるくらい傷ついて、使い物になりませんでした。<br>
+  仕方なく、1枚2200円のフィルムを買い直したら品物はとても良かったのですが、フィルム1枚2200円の時代は恐ろしいと思いました。<br>
+  </div> 
+
+   <!-- 日記その1 --> <div class="diary-entry">
+   「元気者」というミッキーマウスマーチでしか聞いたことのない言葉を、いつか使ってみたいです。れめさめは元気者には程遠いですね。 <br>
+   </div>
+
+   <!-- 日記その1 --> <div class="diary-entry">
+   私が描く叶黎明がいつもニコニコしているのは、隣に礼二君を置くと勝手に歯を見せてピースして笑うからです。<br>
+　　</div>
+
+<!-- 日記一覧へ戻る -->
+<a class="back" href="diary.html">
+  日記一覧へ戻る
+</a>
+<!-- トップへ戻る -->
+<a class="back" href="home.html">
+  トップへ戻る
+</a>
+</div>
+</body>
+</html>
